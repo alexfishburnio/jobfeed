@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T11:02:46.404Z",
+  "generated_at": "2026-12-02T11:02:40.329Z",
   "days": [
     {
       "date": "2026-11-20",
       "counts": {
-        "active": 178,
-        "closed_today": 3,
-        "closed": 9,
+        "active": 176,
+        "closed_today": 2,
+        "closed": 12,
         "excluded": 11
       },
       "postings": [
@@ -1312,15 +1312,15 @@
           ]
         },
         {
-          "id": "greenhouse:instacart:8198282",
+          "id": "greenhouse:instacart:8198284",
           "company": "Instacart",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Director of Product, Logistics",
-          "location_raw": "United States - Remote",
+          "location_raw": "Canada - Remote (ON, AB, BC, or NS Only)",
           "locations": [
-            "United States - Remote",
-            "Canada - Remote (ON, AB, BC, or NS Only)"
+            "Canada - Remote (ON, AB, BC, or NS Only)",
+            "United States - Remote"
           ],
           "metro": "remote",
           "mode": "fully_remote",
@@ -1328,8 +1328,8 @@
           "level": "director",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-09-16T12:35:17-04:00",
-          "apply_url": "https://instacart.careers/job/?gh_jid=8198282",
+          "posted_date": "2026-09-16T12:35:19-04:00",
+          "apply_url": "https://instacart.careers/job/?gh_jid=8198284",
           "ads_score": 3,
           "consumer_score": 2,
           "ads_keywords": [
@@ -1354,8 +1354,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:instacart:8198282",
-            "greenhouse:instacart:8198284"
+            "greenhouse:instacart:8198284",
+            "greenhouse:instacart:8198282"
           ]
         },
         {
@@ -1756,24 +1756,24 @@
           ]
         },
         {
-          "id": "greenhouse:lyft:8922068002",
+          "id": "greenhouse:lyft:8927146002",
           "company": "Lyft",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Staff Product Manager I, Base Pricing",
-          "location_raw": "New York, NY",
+          "location_raw": "Toronto, Canada",
           "locations": [
-            "New York, NY",
-            "Toronto, Canada"
+            "Toronto, Canada",
+            "New York, NY"
           ],
-          "metro": "nyc",
+          "metro": "other",
           "mode": "hybrid_2_3",
           "office_days": 3,
           "level": "principal_senior",
           "salary_min_base": 176000,
           "salary_max_base": 220000,
-          "posted_date": "2026-10-28T12:00:54-04:00",
-          "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8922068002?gh_jid=8922068002",
+          "posted_date": "2026-11-03T12:55:36-05:00",
+          "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002",
           "ads_score": 3,
           "consumer_score": 1,
           "ads_keywords": [
@@ -1798,8 +1798,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:lyft:8922068002",
-            "greenhouse:lyft:8927146002"
+            "greenhouse:lyft:8927146002",
+            "greenhouse:lyft:8922068002"
           ]
         },
         {
@@ -1974,47 +1974,6 @@
           "grouped_count": 1,
           "grouped_ids": [
             "greenhouse:stripe:7983854"
-          ]
-        },
-        {
-          "id": "greenhouse:stripe:8393939",
-          "company": "Stripe",
-          "tier": 2,
-          "ats": "greenhouse",
-          "title": "Product Manager, Finance Operations",
-          "location_raw": "US-Remote",
-          "locations": [
-            "US-Remote"
-          ],
-          "metro": "remote",
-          "mode": "fully_remote",
-          "office_days": null,
-          "level": "mid_level",
-          "salary_min_base": null,
-          "salary_max_base": null,
-          "posted_date": "2026-11-16T14:44:04-05:00",
-          "apply_url": "https://stripe.com/jobs/search?gh_jid=8393939",
-          "ads_score": 1,
-          "consumer_score": 3,
-          "ads_keywords": [
-            "platform"
-          ],
-          "consumer_keywords": [
-            "engagement",
-            "user",
-            "lifecycle"
-          ],
-          "base_fit": 3,
-          "fit_score": 3,
-          "realism_score": 1,
-          "priority_score": 3,
-          "recommended_resume": "general",
-          "first_seen_date": "2026-11-20",
-          "status": "active",
-          "closed_date": null,
-          "grouped_count": 1,
-          "grouped_ids": [
-            "greenhouse:stripe:8393939"
           ]
         },
         {
@@ -2884,17 +2843,17 @@
           ]
         },
         {
-          "id": "greenhouse:roku:8329310",
+          "id": "greenhouse:roku:8328674",
           "company": "Roku",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Senior Product Manager, Brand Outcomes, Video and Native Advertising",
-          "location_raw": "Boston, Massachusetts",
+          "location_raw": "San Jose, California",
           "locations": [
-            "Boston, Massachusetts",
+            "San Jose, California",
             "Santa Monica, California",
             "New York, New York",
-            "San Jose, California"
+            "Boston, Massachusetts"
           ],
           "metro": "other",
           "mode": "hybrid_4_plus",
@@ -2902,8 +2861,8 @@
           "level": "principal_senior",
           "salary_min_base": 119100,
           "salary_max_base": 307600,
-          "posted_date": "2026-10-28T12:54:36-04:00",
-          "apply_url": "https://www.weareroku.com/jobs/8329310?gh_jid=8329310",
+          "posted_date": "2026-10-28T12:54:33-04:00",
+          "apply_url": "https://www.weareroku.com/jobs/8328674?gh_jid=8328674",
           "ads_score": 5,
           "consumer_score": 2,
           "ads_keywords": [
@@ -2933,10 +2892,10 @@
           ],
           "grouped_count": 4,
           "grouped_ids": [
-            "greenhouse:roku:8329310",
+            "greenhouse:roku:8328674",
             "greenhouse:roku:8329342",
             "greenhouse:roku:8329327",
-            "greenhouse:roku:8328674"
+            "greenhouse:roku:8329310"
           ]
         },
         {
@@ -4188,15 +4147,15 @@
           ]
         },
         {
-          "id": "greenhouse:affirm:8009663003",
+          "id": "greenhouse:affirm:8009665003",
           "company": "Affirm",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Senior Product Manager, Consumer Payments",
-          "location_raw": "Remote US",
+          "location_raw": "Remote Canada",
           "locations": [
-            "Remote US",
-            "Remote Canada"
+            "Remote Canada",
+            "Remote US"
           ],
           "metro": "remote",
           "mode": "fully_remote",
@@ -4204,8 +4163,8 @@
           "level": "principal_senior",
           "salary_min_base": 153000,
           "salary_max_base": 255000,
-          "posted_date": "2026-10-08T12:58:58-04:00",
-          "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8009663003",
+          "posted_date": "2026-10-08T12:59:00-04:00",
+          "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8009665003",
           "ads_score": 0,
           "consumer_score": 3,
           "ads_keywords": [],
@@ -4227,8 +4186,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:affirm:8009663003",
-            "greenhouse:affirm:8009665003"
+            "greenhouse:affirm:8009665003",
+            "greenhouse:affirm:8009663003"
           ]
         },
         {
@@ -4694,43 +4653,6 @@
           ]
         },
         {
-          "id": "greenhouse:discord:8847080002",
-          "company": "Discord",
-          "tier": 2,
-          "ats": "greenhouse",
-          "title": "Group Product Manager, Data/ML",
-          "location_raw": "San Francisco Bay Area",
-          "locations": [
-            "San Francisco Bay Area"
-          ],
-          "metro": "sf",
-          "mode": "hybrid_2_3",
-          "office_days": 3,
-          "level": "senior_director",
-          "salary_min_base": null,
-          "salary_max_base": null,
-          "posted_date": "2026-10-23T16:58:26-04:00",
-          "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8847080002",
-          "ads_score": 1,
-          "consumer_score": 0,
-          "ads_keywords": [
-            "platform"
-          ],
-          "consumer_keywords": [],
-          "base_fit": 1,
-          "fit_score": 1,
-          "realism_score": 0.3,
-          "priority_score": 0.3,
-          "recommended_resume": "aipm",
-          "first_seen_date": "2026-11-20",
-          "status": "active",
-          "closed_date": null,
-          "grouped_count": 1,
-          "grouped_ids": [
-            "greenhouse:discord:8847080002"
-          ]
-        },
-        {
           "id": "greenhouse:roblox:7528249",
           "company": "Roblox",
           "tier": 2,
@@ -5029,15 +4951,15 @@
           ]
         },
         {
-          "id": "greenhouse:epicgames:6218275004",
+          "id": "greenhouse:epicgames:6218273004",
           "company": "Epic Games",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Sr. Product Manager (Epic Online Services)",
-          "location_raw": "BLANK,BLANK,Multiple Locations",
+          "location_raw": "Cary,North Carolina,United States",
           "locations": [
-            "BLANK,BLANK,Multiple Locations",
-            "Cary,North Carolina,United States"
+            "Cary,North Carolina,United States",
+            "BLANK,BLANK,Multiple Locations"
           ],
           "metro": "other",
           "mode": "fully_onsite",
@@ -5045,8 +4967,8 @@
           "level": "mid_level",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-11-02T11:06:45-05:00",
-          "apply_url": "https://epicgames.com/careers/jobs/6218275004?gh_jid=6218275004",
+          "posted_date": "2026-11-02T11:06:43-05:00",
+          "apply_url": "https://epicgames.com/careers/jobs/6218273004?gh_jid=6218273004",
           "ads_score": 1,
           "consumer_score": 5,
           "ads_keywords": [
@@ -5072,8 +4994,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:epicgames:6218275004",
-            "greenhouse:epicgames:6218273004"
+            "greenhouse:epicgames:6218273004",
+            "greenhouse:epicgames:6218275004"
           ]
         },
         {
@@ -5343,24 +5265,24 @@
           ]
         },
         {
-          "id": "greenhouse:zetaglobal:6219228004",
+          "id": "greenhouse:zetaglobal:6224152004",
           "company": "Zeta Global",
           "tier": 2.5,
           "ats": "greenhouse",
           "title": "Director of Product Management, Acquisition Intelligence",
-          "location_raw": "New York, NY",
+          "location_raw": "Atlanta, GA",
           "locations": [
-            "New York, NY",
-            "Atlanta, GA"
+            "Atlanta, GA",
+            "New York, NY"
           ],
-          "metro": "nyc",
+          "metro": "other",
           "mode": "fully_onsite",
           "office_days": null,
           "level": "director",
           "salary_min_base": 220000,
           "salary_max_base": 250000,
-          "posted_date": "2026-10-14T11:53:40-04:00",
-          "apply_url": "https://job-boards.greenhouse.io/zetaglobal/jobs/6219228004",
+          "posted_date": "2026-10-14T11:53:41-04:00",
+          "apply_url": "https://job-boards.greenhouse.io/zetaglobal/jobs/6224152004",
           "ads_score": 1,
           "consumer_score": 2,
           "ads_keywords": [
@@ -5384,8 +5306,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:zetaglobal:6219228004",
-            "greenhouse:zetaglobal:6224152004"
+            "greenhouse:zetaglobal:6224152004",
+            "greenhouse:zetaglobal:6219228004"
           ]
         },
         {
@@ -5735,7 +5657,7 @@
           "company": "Nextdoor",
           "tier": 3,
           "ats": "greenhouse",
-          "title": "Principal Product Manager, Ads Delivery & Optimization",
+          "title": "Principal Product Manager, Ads Marketplace & Optimization",
           "location_raw": "US Remote",
           "locations": [
             "US Remote"
@@ -5751,6 +5673,7 @@
           "ads_score": 5,
           "consumer_score": 2,
           "ads_keywords": [
+            "yield",
             "advertiser",
             "monetization",
             "auction",
@@ -6221,24 +6144,24 @@
           ]
         },
         {
-          "id": "greenhouse:databricks:8876675002",
+          "id": "greenhouse:databricks:8811265002",
           "company": "Databricks",
           "tier": 3,
           "ats": "greenhouse",
           "title": "Sr. Product Manager, Lakebase/Lakehouse",
-          "location_raw": "Seattle, Washington",
+          "location_raw": "San Francisco, California",
           "locations": [
-            "Seattle, Washington",
-            "San Francisco, California"
+            "San Francisco, California",
+            "Seattle, Washington"
           ],
-          "metro": "dc",
+          "metro": "sf",
           "mode": "fully_onsite",
           "office_days": null,
           "level": "mid_level",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-10-07T15:09:28-04:00",
-          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
+          "posted_date": "2026-10-07T15:09:26-04:00",
+          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
           "ads_score": 1,
           "consumer_score": 2,
           "ads_keywords": [
@@ -6262,8 +6185,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:databricks:8876675002",
-            "greenhouse:databricks:8811265002"
+            "greenhouse:databricks:8811265002",
+            "greenhouse:databricks:8876675002"
           ]
         },
         {
@@ -6838,27 +6761,27 @@
           ]
         },
         {
-          "id": "greenhouse:braze:8209238",
+          "id": "greenhouse:braze:8209242",
           "company": "Braze",
           "tier": 3,
           "ats": "greenhouse",
           "title": "Lead Product Manager, Banners & Content Cards",
-          "location_raw": "Austin",
+          "location_raw": "San Francisco",
           "locations": [
-            "Austin",
+            "San Francisco",
             "New York City",
             "Toronto",
-            "Chicago",
-            "San Francisco"
+            "Austin",
+            "Chicago"
           ],
-          "metro": "other",
+          "metro": "sf",
           "mode": "hybrid_2_3",
           "office_days": null,
           "level": "principal_senior",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-09-16T15:38:24-04:00",
-          "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8209238",
+          "posted_date": "2026-09-16T15:38:28-04:00",
+          "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8209242",
           "ads_score": 1,
           "consumer_score": 4,
           "ads_keywords": [
@@ -6885,11 +6808,11 @@
           ],
           "grouped_count": 5,
           "grouped_ids": [
-            "greenhouse:braze:8209238",
+            "greenhouse:braze:8209242",
             "greenhouse:braze:8193400",
             "greenhouse:braze:8194300",
-            "greenhouse:braze:8209240",
-            "greenhouse:braze:8209242"
+            "greenhouse:braze:8209238",
+            "greenhouse:braze:8209240"
           ]
         },
         {
@@ -7606,6 +7529,84 @@
           ]
         },
         {
+          "id": "greenhouse:stripe:8393939",
+          "company": "Stripe",
+          "tier": 2,
+          "ats": "greenhouse",
+          "title": "Product Manager, Finance Operations",
+          "location_raw": "US-Remote",
+          "locations": [
+            "US-Remote"
+          ],
+          "metro": "remote",
+          "mode": "fully_remote",
+          "office_days": null,
+          "level": "mid_level",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-11-16T14:44:04-05:00",
+          "apply_url": "https://stripe.com/jobs/search?gh_jid=8393939",
+          "ads_score": 1,
+          "consumer_score": 3,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [
+            "engagement",
+            "user",
+            "lifecycle"
+          ],
+          "base_fit": 3,
+          "fit_score": 3,
+          "realism_score": 1,
+          "priority_score": 3,
+          "recommended_resume": "general",
+          "first_seen_date": "2026-11-20",
+          "status": "closed_today",
+          "closed_date": "2026-12-02",
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:stripe:8393939"
+          ]
+        },
+        {
+          "id": "greenhouse:discord:8847080002",
+          "company": "Discord",
+          "tier": 2,
+          "ats": "greenhouse",
+          "title": "Group Product Manager, Data/ML",
+          "location_raw": "San Francisco Bay Area",
+          "locations": [
+            "San Francisco Bay Area"
+          ],
+          "metro": "sf",
+          "mode": "hybrid_2_3",
+          "office_days": 3,
+          "level": "senior_director",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-10-23T16:58:26-04:00",
+          "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8847080002",
+          "ads_score": 1,
+          "consumer_score": 0,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [],
+          "base_fit": 1,
+          "fit_score": 1,
+          "realism_score": 0.3,
+          "priority_score": 0.3,
+          "recommended_resume": "aipm",
+          "first_seen_date": "2026-11-20",
+          "status": "closed_today",
+          "closed_date": "2026-12-02",
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:discord:8847080002"
+          ]
+        },
+        {
           "id": "greenhouse:pinterest:8132504",
           "company": "Pinterest",
           "tier": 2,
@@ -7643,7 +7644,7 @@
           "priority_score": 2.0999999999999996,
           "recommended_resume": "ads",
           "first_seen_date": "2026-11-20",
-          "status": "closed_today",
+          "status": "closed",
           "closed_date": "2026-12-01",
           "grouped_count": 1,
           "grouped_ids": [
@@ -7685,7 +7686,7 @@
           "priority_score": 0.30000000000000004,
           "recommended_resume": "general",
           "first_seen_date": "2026-11-20",
-          "status": "closed_today",
+          "status": "closed",
           "closed_date": "2026-12-01",
           "grouped_count": 1,
           "grouped_ids": [
@@ -7729,7 +7730,7 @@
           "priority_score": 1.5,
           "recommended_resume": "general",
           "first_seen_date": "2026-11-20",
-          "status": "closed_today",
+          "status": "closed",
           "closed_date": "2026-12-01",
           "metros": [
             "remote"
@@ -9609,6 +9610,340 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "counts": {
+        "active": 8,
+        "closed_today": 0,
+        "closed": 0,
+        "excluded": 0
+      },
+      "postings": [
+        {
+          "id": "greenhouse:anthropic:5497327008",
+          "company": "Anthropic",
+          "tier": 1,
+          "ats": "greenhouse",
+          "title": "Product Manager, GTM Agents",
+          "location_raw": "New York City, NY; San Francisco, CA; Seattle, WA",
+          "locations": [
+            "New York City, NY",
+            "San Francisco, CA",
+            "Seattle, WA"
+          ],
+          "metro": "nyc",
+          "mode": "hybrid_2_3",
+          "office_days": null,
+          "level": "mid_level",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T18:01:30-05:00",
+          "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
+          "ads_score": 0,
+          "consumer_score": 2,
+          "ads_keywords": [],
+          "consumer_keywords": [
+            "growth",
+            "engagement"
+          ],
+          "base_fit": 2,
+          "fit_score": 2,
+          "realism_score": 1,
+          "priority_score": 2,
+          "recommended_resume": "aipm",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:anthropic:5497327008"
+          ]
+        },
+        {
+          "id": "ashby:openai:c33c271c-bb15-4b26-b63c-180a23e1d0f1",
+          "company": "OpenAI",
+          "tier": 1,
+          "ats": "ashby",
+          "title": "Product Manager, Agent Safety",
+          "location_raw": "San Francisco",
+          "locations": [
+            "San Francisco"
+          ],
+          "metro": "sf",
+          "mode": "fully_onsite",
+          "office_days": null,
+          "level": "mid_level",
+          "salary_min_base": 401000,
+          "salary_max_base": 445000,
+          "posted_date": "2026-12-01T19:02:37.321+00:00",
+          "apply_url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1/application",
+          "ads_score": 0,
+          "consumer_score": 3,
+          "ads_keywords": [],
+          "consumer_keywords": [
+            "growth",
+            "user",
+            "lifecycle"
+          ],
+          "base_fit": 3,
+          "fit_score": 3,
+          "realism_score": 1,
+          "priority_score": 3,
+          "recommended_resume": "aipm",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "ashby:openai:c33c271c-bb15-4b26-b63c-180a23e1d0f1"
+          ]
+        },
+        {
+          "id": "ashby:openai:7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
+          "company": "OpenAI",
+          "tier": 1,
+          "ats": "ashby",
+          "title": "Product Manager, Healthcare",
+          "location_raw": "San Francisco",
+          "locations": [
+            "San Francisco"
+          ],
+          "metro": "sf",
+          "mode": "hybrid_2_3",
+          "office_days": 3,
+          "level": "mid_level",
+          "salary_min_base": 401000,
+          "salary_max_base": 510000,
+          "posted_date": "2026-12-01T19:03:10.595+00:00",
+          "apply_url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b/application",
+          "ads_score": 0,
+          "consumer_score": 2,
+          "ads_keywords": [],
+          "consumer_keywords": [
+            "retention",
+            "user"
+          ],
+          "base_fit": 2,
+          "fit_score": 2,
+          "realism_score": 1,
+          "priority_score": 2,
+          "recommended_resume": "aipm",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "ashby:openai:7f925a0c-c808-40ab-8daf-bbd5ea2aae2b"
+          ]
+        },
+        {
+          "id": "greenhouse:stripe:8435342",
+          "company": "Stripe",
+          "tier": 2,
+          "ats": "greenhouse",
+          "title": "Product Operations Manager",
+          "location_raw": "NYC, SF, Seattle, US",
+          "locations": [
+            "NYC, SF, Seattle, US"
+          ],
+          "metro": "other",
+          "mode": "fully_onsite",
+          "office_days": null,
+          "level": "unknown",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T18:19:19-05:00",
+          "apply_url": "https://stripe.com/jobs/search?gh_jid=8435342",
+          "ads_score": 1,
+          "consumer_score": 2,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [
+            "growth",
+            "user"
+          ],
+          "base_fit": 2,
+          "fit_score": 2,
+          "realism_score": 1,
+          "priority_score": 2,
+          "recommended_resume": "general",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:stripe:8435342"
+          ]
+        },
+        {
+          "id": "greenhouse:stripe:8422270",
+          "company": "Stripe",
+          "tier": 2,
+          "ats": "greenhouse",
+          "title": "Staff Product Manager, Experimental Projects",
+          "location_raw": "San Francisco, New York, Seattle, US - Remote",
+          "locations": [
+            "San Francisco, New York, Seattle, US - Remote"
+          ],
+          "metro": "sf",
+          "mode": "fully_remote",
+          "office_days": null,
+          "level": "principal_senior",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T09:58:01-05:00",
+          "apply_url": "https://stripe.com/jobs/search?gh_jid=8422270",
+          "ads_score": 1,
+          "consumer_score": 2,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [
+            "growth",
+            "user"
+          ],
+          "base_fit": 2,
+          "fit_score": 2,
+          "realism_score": 1,
+          "priority_score": 2,
+          "recommended_resume": "general",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:stripe:8422270"
+          ]
+        },
+        {
+          "id": "greenhouse:thetradedesk:5313394007",
+          "company": "The Trade Desk",
+          "tier": 2.5,
+          "ats": "greenhouse",
+          "title": "Staff Product Manager, Incrementality & Experimentation",
+          "location_raw": "Denver; New York; San Francisco",
+          "locations": [
+            "Denver",
+            "New York",
+            "San Francisco"
+          ],
+          "metro": "nyc",
+          "mode": "fully_onsite",
+          "office_days": null,
+          "level": "principal_senior",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T14:18:16-05:00",
+          "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313394007",
+          "ads_score": 5,
+          "consumer_score": 1,
+          "ads_keywords": [
+            "programmatic",
+            "ad tech",
+            "advertiser",
+            "bid",
+            "platform"
+          ],
+          "consumer_keywords": [
+            "mobile app"
+          ],
+          "base_fit": 5,
+          "fit_score": 5,
+          "realism_score": 1,
+          "priority_score": 5,
+          "recommended_resume": "ads",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:thetradedesk:5313394007"
+          ]
+        },
+        {
+          "id": "greenhouse:databricks:8614587002",
+          "company": "Databricks",
+          "tier": 3,
+          "ats": "greenhouse",
+          "title": "Sr. Staff Product Security Engineer",
+          "location_raw": "United States",
+          "locations": [
+            "United States"
+          ],
+          "metro": "other",
+          "mode": "fully_onsite",
+          "office_days": null,
+          "level": "principal_senior",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T16:41:09-05:00",
+          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002",
+          "ads_score": 1,
+          "consumer_score": 1,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [
+            "lifecycle"
+          ],
+          "base_fit": 1,
+          "fit_score": 1,
+          "realism_score": 1,
+          "priority_score": 1,
+          "recommended_resume": "aipm",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:databricks:8614587002"
+          ]
+        },
+        {
+          "id": "greenhouse:scopely:5493747008",
+          "company": "Scopely",
+          "tier": 4,
+          "ats": "greenhouse",
+          "title": "Director of Product, Gameplay",
+          "location_raw": "US - Culver City, California, United States; US - United States",
+          "locations": [
+            "US - Culver City, California, United States",
+            "US - United States"
+          ],
+          "metro": "la",
+          "mode": "fully_remote",
+          "office_days": null,
+          "level": "director",
+          "salary_min_base": null,
+          "salary_max_base": null,
+          "posted_date": "2026-12-01T14:48:46-05:00",
+          "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5493747008?gh_jid=5493747008",
+          "ads_score": 1,
+          "consumer_score": 2,
+          "ads_keywords": [
+            "platform"
+          ],
+          "consumer_keywords": [
+            "user",
+            "lifecycle"
+          ],
+          "base_fit": 2,
+          "fit_score": 2,
+          "realism_score": 1,
+          "priority_score": 2,
+          "recommended_resume": "general",
+          "first_seen_date": "2026-12-02",
+          "status": "active",
+          "closed_date": null,
+          "grouped_count": 1,
+          "grouped_ids": [
+            "greenhouse:scopely:5493747008"
+          ]
+        }
+      ],
+      "excluded": []
     }
   ]
 }
