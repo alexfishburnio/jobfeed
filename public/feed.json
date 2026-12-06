@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:02:47.453Z",
+  "generated_at": "2026-12-06T11:02:43.899Z",
   "days": [
     {
       "date": "2026-11-20",
@@ -2639,17 +2639,17 @@
           ]
         },
         {
-          "id": "greenhouse:roku:8328674",
+          "id": "greenhouse:roku:8329310",
           "company": "Roku",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Senior Product Manager, Brand Outcomes, Video and Native Advertising",
-          "location_raw": "San Jose, California",
+          "location_raw": "Boston, Massachusetts",
           "locations": [
+            "Boston, Massachusetts",
             "San Jose, California",
             "Santa Monica, California",
-            "New York, New York",
-            "Boston, Massachusetts"
+            "New York, New York"
           ],
           "metro": "other",
           "mode": "hybrid_4_plus",
@@ -2657,8 +2657,8 @@
           "level": "principal_senior",
           "salary_min_base": 119100,
           "salary_max_base": 307600,
-          "posted_date": "2026-10-28T12:54:33-04:00",
-          "apply_url": "https://www.weareroku.com/jobs/8328674?gh_jid=8328674",
+          "posted_date": "2026-10-28T12:54:36-04:00",
+          "apply_url": "https://www.weareroku.com/jobs/8329310?gh_jid=8329310",
           "ads_score": 5,
           "consumer_score": 2,
           "ads_keywords": [
@@ -2688,10 +2688,10 @@
           ],
           "grouped_count": 4,
           "grouped_ids": [
+            "greenhouse:roku:8329310",
             "greenhouse:roku:8328674",
             "greenhouse:roku:8329342",
-            "greenhouse:roku:8329327",
-            "greenhouse:roku:8329310"
+            "greenhouse:roku:8329327"
           ]
         },
         {
@@ -2745,24 +2745,24 @@
           ]
         },
         {
-          "id": "greenhouse:roku:8325014",
+          "id": "greenhouse:roku:8263080",
           "company": "Roku",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Senior Product Manager, Creative and Generative AI",
-          "location_raw": "San Jose, California",
+          "location_raw": "New York, New York",
           "locations": [
-            "San Jose, California",
-            "New York, New York"
+            "New York, New York",
+            "San Jose, California"
           ],
-          "metro": "other",
+          "metro": "nyc",
           "mode": "hybrid_4_plus",
           "office_days": 4,
           "level": "principal_senior",
           "salary_min_base": 119100,
           "salary_max_base": 307600,
-          "posted_date": "2026-10-26T16:24:07-04:00",
-          "apply_url": "https://www.weareroku.com/jobs/8325014?gh_jid=8325014",
+          "posted_date": "2026-10-07T17:13:54-04:00",
+          "apply_url": "https://www.weareroku.com/jobs/8263080?gh_jid=8263080",
           "ads_score": 3,
           "consumer_score": 3,
           "ads_keywords": [
@@ -2789,8 +2789,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:roku:8325014",
-            "greenhouse:roku:8263080"
+            "greenhouse:roku:8263080",
+            "greenhouse:roku:8325014"
           ]
         },
         {
@@ -3903,15 +3903,15 @@
           ]
         },
         {
-          "id": "greenhouse:affirm:8009665003",
+          "id": "greenhouse:affirm:8009663003",
           "company": "Affirm",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Senior Product Manager, Consumer Payments",
-          "location_raw": "Remote Canada",
+          "location_raw": "Remote US",
           "locations": [
-            "Remote Canada",
-            "Remote US"
+            "Remote US",
+            "Remote Canada"
           ],
           "metro": "remote",
           "mode": "fully_remote",
@@ -3919,8 +3919,8 @@
           "level": "principal_senior",
           "salary_min_base": 153000,
           "salary_max_base": 255000,
-          "posted_date": "2026-10-08T12:59:00-04:00",
-          "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8009665003",
+          "posted_date": "2026-10-08T12:58:58-04:00",
+          "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8009663003",
           "ads_score": 0,
           "consumer_score": 3,
           "ads_keywords": [],
@@ -3942,8 +3942,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:affirm:8009665003",
-            "greenhouse:affirm:8009663003"
+            "greenhouse:affirm:8009663003",
+            "greenhouse:affirm:8009665003"
           ]
         },
         {
@@ -7746,8 +7746,8 @@
     {
       "date": "2026-11-24",
       "counts": {
-        "active": 6,
-        "closed_today": 0,
+        "active": 5,
+        "closed_today": 1,
         "closed": 2,
         "excluded": 0
       },
@@ -7997,8 +7997,8 @@
           "priority_score": 1,
           "recommended_resume": "aipm",
           "first_seen_date": "2026-11-24",
-          "status": "active",
-          "closed_date": null,
+          "status": "closed_today",
+          "closed_date": "2026-12-06",
           "grouped_count": 1,
           "grouped_ids": [
             "greenhouse:mixpanel:8406662"
@@ -8334,7 +8334,7 @@
           "level": "ai_company_role",
           "salary_min_base": 220000,
           "salary_max_base": 405000,
-          "posted_date": "2026-11-30T05:51:33.472+00:00",
+          "posted_date": "2026-12-06T01:18:56.922+00:00",
           "apply_url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b/application",
           "ads_score": 0,
           "consumer_score": 1,
