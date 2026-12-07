@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:02:43.899Z",
+  "generated_at": "2026-12-07T11:03:01.178Z",
   "days": [
     {
       "date": "2026-11-20",
@@ -5801,24 +5801,24 @@
           ]
         },
         {
-          "id": "greenhouse:databricks:8876675002",
+          "id": "greenhouse:databricks:8811265002",
           "company": "Databricks",
           "tier": 3,
           "ats": "greenhouse",
           "title": "Sr. Product Manager, Lakebase/Lakehouse",
-          "location_raw": "Seattle, Washington",
+          "location_raw": "San Francisco, California",
           "locations": [
-            "Seattle, Washington",
-            "San Francisco, California"
+            "San Francisco, California",
+            "Seattle, Washington"
           ],
-          "metro": "dc",
+          "metro": "sf",
           "mode": "fully_onsite",
           "office_days": null,
           "level": "mid_level",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-10-07T15:09:28-04:00",
-          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
+          "posted_date": "2026-10-07T15:09:26-04:00",
+          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
           "ads_score": 1,
           "consumer_score": 2,
           "ads_keywords": [
@@ -5842,8 +5842,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:databricks:8876675002",
-            "greenhouse:databricks:8811265002"
+            "greenhouse:databricks:8811265002",
+            "greenhouse:databricks:8876675002"
           ]
         },
         {
@@ -7653,15 +7653,15 @@
           ]
         },
         {
-          "id": "greenhouse:stripe:8406995",
+          "id": "greenhouse:stripe:8384780",
           "company": "Stripe",
           "tier": 2,
           "ats": "greenhouse",
           "title": "Product Manager, Payment Methods, EMEA",
-          "location_raw": "Dublin",
+          "location_raw": "London",
           "locations": [
-            "Dublin",
-            "London"
+            "London",
+            "Dublin"
           ],
           "metro": "other",
           "mode": "fully_onsite",
@@ -7669,8 +7669,8 @@
           "level": "mid_level",
           "salary_min_base": null,
           "salary_max_base": null,
-          "posted_date": "2026-11-20T14:53:56-05:00",
-          "apply_url": "https://stripe.com/jobs/search?gh_jid=8406995",
+          "posted_date": "2026-11-20T14:52:23-05:00",
+          "apply_url": "https://stripe.com/jobs/search?gh_jid=8384780",
           "ads_score": 1,
           "consumer_score": 2,
           "ads_keywords": [
@@ -7693,8 +7693,8 @@
           ],
           "grouped_count": 2,
           "grouped_ids": [
-            "greenhouse:stripe:8406995",
-            "greenhouse:stripe:8384780"
+            "greenhouse:stripe:8384780",
+            "greenhouse:stripe:8406995"
           ]
         },
         {
@@ -7747,8 +7747,8 @@
       "date": "2026-11-24",
       "counts": {
         "active": 5,
-        "closed_today": 1,
-        "closed": 2,
+        "closed_today": 0,
+        "closed": 3,
         "excluded": 0
       },
       "postings": [
@@ -7997,7 +7997,7 @@
           "priority_score": 1,
           "recommended_resume": "aipm",
           "first_seen_date": "2026-11-24",
-          "status": "closed_today",
+          "status": "closed",
           "closed_date": "2026-12-06",
           "grouped_count": 1,
           "grouped_ids": [
