@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "postings": {
     "greenhouse:anthropic:5394887008": {
       "first_seen_date": "2026-08-31",
@@ -161,13 +161,18 @@
       "status": "active",
       "closed_date": null
     },
+    "greenhouse:reddit:8400056": {
+      "first_seen_date": "2026-11-21",
+      "status": "active",
+      "closed_date": null
+    },
     "greenhouse:reddit:8407162": {
       "first_seen_date": "2026-11-21",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:reddit:8400056": {
-      "first_seen_date": "2026-11-21",
+    "greenhouse:pinterest:8430338": {
+      "first_seen_date": "2026-12-08",
       "status": "active",
       "closed_date": null
     },
@@ -196,11 +201,6 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:pinterest:8234540": {
-      "first_seen_date": "2026-11-20",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:pinterest:7985302": {
       "first_seen_date": "2026-11-20",
       "status": "active",
@@ -216,17 +216,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:instacart:8198282": {
-      "first_seen_date": "2026-11-20",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:instacart:8198284": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:instacart:8356130": {
+    "greenhouse:instacart:8198282": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -236,7 +231,7 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:instacart:8281405": {
+    "greenhouse:instacart:8356130": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -246,12 +241,17 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:instacart:8373034": {
+    "greenhouse:instacart:8281405": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
     "greenhouse:instacart:8373036": {
+      "first_seen_date": "2026-11-20",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:instacart:8373034": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -268,6 +268,11 @@
     },
     "greenhouse:airbnb:8303047": {
       "first_seen_date": "2026-11-20",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:lyft:8979058002": {
+      "first_seen_date": "2026-12-10",
       "status": "active",
       "closed_date": null
     },
@@ -356,12 +361,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:stripe:8406995": {
+    "greenhouse:stripe:8384780": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:stripe:8384780": {
+    "greenhouse:stripe:8406995": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
@@ -416,12 +421,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:stripe:8273741": {
+    "greenhouse:stripe:8264005": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:stripe:8264005": {
+    "greenhouse:stripe:8273741": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -481,11 +486,6 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:stripe:8043083": {
-      "first_seen_date": "2026-07-10",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:stripe:8140438": {
       "first_seen_date": "2026-09-09",
       "status": "active",
@@ -526,16 +526,6 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:7997738": {
-      "first_seen_date": "2026-06-11",
-      "status": "active",
-      "closed_date": null
-    },
-    "greenhouse:roku:7931527": {
-      "first_seen_date": "2026-06-11",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:roku:8353826": {
       "first_seen_date": "2026-11-20",
       "status": "active",
@@ -546,12 +536,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8145007": {
+    "greenhouse:roku:8146077": {
       "first_seen_date": "2026-08-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8146077": {
+    "greenhouse:roku:8145007": {
       "first_seen_date": "2026-08-20",
       "status": "active",
       "closed_date": null
@@ -561,12 +551,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8329310": {
+    "greenhouse:roku:8329327": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8329327": {
+    "greenhouse:roku:8329310": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -581,22 +571,22 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8367866": {
-      "first_seen_date": "2026-11-20",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:roku:8356708": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:roku:8263080": {
+    "greenhouse:roku:8367866": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
     "greenhouse:roku:8325014": {
+      "first_seen_date": "2026-11-20",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:roku:8263080": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -796,22 +786,22 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:affirm:7818070003": {
-      "first_seen_date": "2026-08-10",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:affirm:7818068003": {
       "first_seen_date": "2026-08-10",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:affirm:8009663003": {
-      "first_seen_date": "2026-11-20",
+    "greenhouse:affirm:7818070003": {
+      "first_seen_date": "2026-08-10",
       "status": "active",
       "closed_date": null
     },
     "greenhouse:affirm:8009665003": {
+      "first_seen_date": "2026-11-20",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:affirm:8009663003": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -886,11 +876,6 @@
       "status": "active",
       "closed_date": null
     },
-    "ashby:notion:11e56782-ee28-4025-ba0e-76222b0bfcea": {
-      "first_seen_date": "2026-11-20",
-      "status": "active",
-      "closed_date": null
-    },
     "greenhouse:duolingo:8747171002": {
       "first_seen_date": "2026-08-25",
       "status": "active",
@@ -961,6 +946,11 @@
       "status": "active",
       "closed_date": null
     },
+    "greenhouse:roblox:8439436": {
+      "first_seen_date": "2026-12-10",
+      "status": "active",
+      "closed_date": null
+    },
     "greenhouse:roblox:8222470": {
       "first_seen_date": "2026-11-20",
       "status": "active",
@@ -976,12 +966,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6235184004": {
+    "greenhouse:epicgames:6235186004": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6235186004": {
+    "greenhouse:epicgames:6235184004": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -991,12 +981,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6013333004": {
+    "greenhouse:epicgames:6013462004": {
       "first_seen_date": "2026-06-03",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6013462004": {
+    "greenhouse:epicgames:6013333004": {
       "first_seen_date": "2026-06-03",
       "status": "active",
       "closed_date": null
@@ -1011,12 +1001,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6218273004": {
+    "greenhouse:epicgames:6218275004": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:epicgames:6218275004": {
+    "greenhouse:epicgames:6218273004": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -1541,13 +1531,13 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:scaleai:4644742005": {
-      "first_seen_date": "2026-12-03",
+    "greenhouse:scaleai:4673051005": {
+      "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:scaleai:4673051005": {
-      "first_seen_date": "2026-04-29",
+    "greenhouse:scaleai:4644742005": {
+      "first_seen_date": "2026-12-03",
       "status": "active",
       "closed_date": null
     },
@@ -1566,6 +1556,11 @@
       "status": "active",
       "closed_date": null
     },
+    "greenhouse:scaleai:4759780005": {
+      "first_seen_date": "2026-12-10",
+      "status": "active",
+      "closed_date": null
+    },
     "greenhouse:scaleai:4612403005": {
       "first_seen_date": "2026-04-29",
       "status": "active",
@@ -1581,12 +1576,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:8200284002": {
+    "greenhouse:databricks:8200462002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:8200462002": {
+    "greenhouse:databricks:8200284002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
@@ -1601,12 +1596,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:7680573002": {
+    "greenhouse:databricks:8235785002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:8235785002": {
+    "greenhouse:databricks:7680573002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
@@ -1696,12 +1691,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:7110509002": {
+    "greenhouse:databricks:7110499002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:databricks:7110499002": {
+    "greenhouse:databricks:7110509002": {
       "first_seen_date": "2026-04-29",
       "status": "active",
       "closed_date": null
@@ -1796,27 +1791,7 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8464942": {
-      "first_seen_date": "2026-12-09",
-      "status": "active",
-      "closed_date": null
-    },
-    "greenhouse:braze:8464894": {
-      "first_seen_date": "2026-12-09",
-      "status": "active",
-      "closed_date": null
-    },
-    "greenhouse:braze:8464891": {
-      "first_seen_date": "2026-12-09",
-      "status": "active",
-      "closed_date": null
-    },
-    "greenhouse:braze:8463860": {
-      "first_seen_date": "2026-12-09",
-      "status": "active",
-      "closed_date": null
-    },
-    "greenhouse:braze:8463846": {
+    "greenhouse:braze:8464920": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
@@ -1826,12 +1801,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8464937": {
+    "greenhouse:braze:8463846": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8464883": {
+    "greenhouse:braze:8463860": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
@@ -1841,18 +1816,33 @@
       "status": "active",
       "closed_date": null
     },
+    "greenhouse:braze:8464883": {
+      "first_seen_date": "2026-12-09",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:braze:8464891": {
+      "first_seen_date": "2026-12-09",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:braze:8464894": {
+      "first_seen_date": "2026-12-09",
+      "status": "active",
+      "closed_date": null
+    },
     "greenhouse:braze:8464933": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8464920": {
+    "greenhouse:braze:8464937": {
       "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8193400": {
-      "first_seen_date": "2026-11-20",
+    "greenhouse:braze:8464942": {
+      "first_seen_date": "2026-12-09",
       "status": "active",
       "closed_date": null
     },
@@ -1861,7 +1851,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8209238": {
+    "greenhouse:braze:8209242": {
+      "first_seen_date": "2026-11-20",
+      "status": "active",
+      "closed_date": null
+    },
+    "greenhouse:braze:8193400": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -1871,7 +1866,7 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:braze:8209242": {
+    "greenhouse:braze:8209238": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -1961,13 +1956,13 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:gleanwork:4525519005": {
-      "first_seen_date": "2026-11-20",
+    "greenhouse:gleanwork:4694764005": {
+      "first_seen_date": "2026-05-12",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:gleanwork:4694764005": {
-      "first_seen_date": "2026-05-12",
+    "greenhouse:gleanwork:4525519005": {
+      "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
@@ -1976,12 +1971,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:gleanwork:4702367005": {
+    "greenhouse:gleanwork:4702151005": {
       "first_seen_date": "2026-06-03",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:gleanwork:4702151005": {
+    "greenhouse:gleanwork:4702367005": {
       "first_seen_date": "2026-06-03",
       "status": "active",
       "closed_date": null
@@ -2011,12 +2006,12 @@
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:scopely:5428783008": {
+    "greenhouse:scopely:5435833008": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
     },
-    "greenhouse:scopely:5435833008": {
+    "greenhouse:scopely:5428783008": {
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
@@ -2140,16 +2135,6 @@
       "first_seen_date": "2026-11-20",
       "status": "active",
       "closed_date": null
-    },
-    "greenhouse:pinterest:8430338": {
-      "first_seen_date": "2026-12-08",
-      "status": "closed_today",
-      "closed_date": "2026-12-09"
-    },
-    "greenhouse:roblox:8439436": {
-      "first_seen_date": "2026-12-05",
-      "status": "closed",
-      "closed_date": "2026-12-08"
     }
   }
 }
