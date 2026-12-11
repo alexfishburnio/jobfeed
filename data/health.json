@@ -1,17 +1,22 @@
 {
-  "last_updated": "2026-12-10T11:02:50.205Z",
+  "last_updated": "2026-12-11T11:02:41.613Z",
   "companies": {
     "Anthropic": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 690,
+      "last_job_count": 704,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 690,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 704,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 704
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -76,25 +81,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 634
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 634
         }
       ]
     },
     "OpenAI": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 883,
+      "last_job_count": 904,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 883,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 904,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 904
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -159,25 +164,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 876
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 876
         }
       ]
     },
     "Reddit": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 172,
+      "last_job_count": 176,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 172,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 176,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 176
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -242,25 +247,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 149
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 149
         }
       ]
     },
     "Pinterest": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 132,
+      "last_job_count": 131,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 132,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 131,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 131
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -325,25 +330,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 165
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 166
         }
       ]
     },
     "Instacart": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 109,
+      "last_job_count": 111,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 109,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 111,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 111
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -408,25 +413,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 97
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 97
         }
       ]
     },
     "Spotify": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 2,
+      "consecutive_zero_days": 3,
       "last_nonzero_count": 106,
       "last_nonzero_date": "2026-12-08",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -491,25 +496,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 98
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 97
         }
       ]
     },
     "Airbnb": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 182,
+      "last_job_count": 176,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 182,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 176,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 176
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -574,25 +579,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 200
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 200
         }
       ]
     },
     "Lyft": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 142,
+      "last_job_count": 144,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 142,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 144,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 144
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -657,25 +662,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 143
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 144
         }
       ]
     },
     "Stripe": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 738,
+      "last_job_count": 727,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 738,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 727,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 727
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -740,25 +745,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 771
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 767
         }
       ]
     },
     "Roku": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 83,
+      "last_job_count": 87,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 83,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 87,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 87
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -823,11 +828,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 88
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 92
         }
       ]
     },
@@ -837,11 +837,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"ok\":false,\"error\":\"Document not found\"}",
-      "consecutive_failures": 65,
+      "consecutive_failures": 66,
       "consecutive_zero_days": 91,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -904,11 +909,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -928,11 +928,16 @@
       "last_job_count": 53,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 53,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -997,11 +1002,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -1014,16 +1014,21 @@
       }
     },
     "Coinbase": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 254,
+      "last_job_count": 250,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 254,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 250,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 250
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1088,25 +1093,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 256
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 256
         }
       ]
     },
     "Robinhood": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 184,
+      "last_job_count": 188,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 184,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 188,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 188
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1171,25 +1176,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 162
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 161
         }
       ]
     },
     "Affirm": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 226,
+      "last_job_count": 219,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 226,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 219,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 219
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1254,25 +1259,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 218
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 216
         }
       ]
     },
     "Twilio": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 109,
+      "last_job_count": 111,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 109,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 111,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 111
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1337,11 +1342,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 114
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 114
         }
       ]
     },
@@ -1351,11 +1351,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 135,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -1418,11 +1423,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -1442,11 +1442,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"ok\":false,\"error\":\"Document not found\"}",
-      "consecutive_failures": 65,
+      "consecutive_failures": 66,
       "consecutive_zero_days": 91,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -1511,11 +1516,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -1528,16 +1528,21 @@
       }
     },
     "Figma": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 147,
+      "last_job_count": 150,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 147,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 150,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 150
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1602,25 +1607,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 140
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 141
         }
       ]
     },
     "Notion": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 170,
+      "last_job_count": 172,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 170,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 172,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 172
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1685,25 +1690,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 174
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 174
         }
       ]
     },
     "Duolingo": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 62,
+      "last_job_count": 64,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 62,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 64,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 64
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1766,27 +1771,27 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 54
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 54
         }
       ]
     },
     "Discord": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 29,
+      "last_job_count": 31,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 29,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 31,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 31
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1851,25 +1856,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 30
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 30
         }
       ]
     },
     "Roblox": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 258,
+      "last_job_count": 257,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 258,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 257,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 257
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -1934,25 +1939,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 257
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 259
         }
       ]
     },
     "Epic Games": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 112,
+      "last_job_count": 106,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 112,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 106,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 106
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2017,25 +2022,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 138
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 138
         }
       ]
     },
     "The Trade Desk": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 146,
+      "last_job_count": 145,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 146,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 145,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 145
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2100,25 +2105,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 125
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 125
         }
       ]
     },
     "DoubleVerify": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 27,
+      "consecutive_zero_days": 28,
       "last_nonzero_count": 29,
       "last_nonzero_date": "2026-09-03",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -2183,25 +2188,25 @@
           "date": "2026-11-28",
           "status": "zero",
           "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
-          "status": "zero",
-          "jobs": 0
         }
       ]
     },
     "PubMatic": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 80,
+      "last_job_count": 79,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 80,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 79,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 79
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2266,25 +2271,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 78
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 77
         }
       ]
     },
     "Taboola": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 23,
+      "last_job_count": 22,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 23,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 22,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 22
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2349,11 +2354,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 39
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 39
         }
       ]
     },
@@ -2363,11 +2363,16 @@
       "last_job_count": 9,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 9,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -2430,11 +2435,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -2449,7 +2449,7 @@
       }
     },
     "Nexxen": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 34,
       "last_http_status": 200,
@@ -2457,8 +2457,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 34,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 34
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2523,25 +2528,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 32
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 32
         }
       ]
     },
     "Zeta Global": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 89,
+      "last_job_count": 87,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 89,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 87,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 87
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2606,16 +2611,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 92
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 92
         }
       ]
     },
     "Kargo": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 10,
       "last_http_status": 200,
@@ -2623,8 +2623,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 10,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 10
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2689,16 +2694,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 11
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 11
         }
       ]
     },
     "GumGum": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 10,
       "last_http_status": 200,
@@ -2706,8 +2706,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 10,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 10
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2772,16 +2777,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 7
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 7
         }
       ]
     },
     "Yieldmo": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 4,
       "last_http_status": 200,
@@ -2789,8 +2789,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 4,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 4
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2855,16 +2860,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 4
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 4
         }
       ]
     },
     "Verve": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 35,
       "last_http_status": 200,
@@ -2872,8 +2872,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 35,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 35
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -2938,16 +2943,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 39
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 40
         }
       ]
     },
     "LG Ads": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 15,
       "last_http_status": 200,
@@ -2955,8 +2955,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 15,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 15
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3021,16 +3026,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 14
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 14
         }
       ]
     },
     "Twitch": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 50,
       "last_http_status": 200,
@@ -3038,8 +3038,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 50,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 50
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3104,25 +3109,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 54
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 54
         }
       ]
     },
     "StackAdapt": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 76,
+      "last_job_count": 77,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 76,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 77,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 77
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3187,16 +3192,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 72
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 72
         }
       ]
     },
     "iSpot.tv": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 9,
       "last_http_status": 200,
@@ -3204,8 +3204,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 9,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 9
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3270,25 +3275,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 7
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 7
         }
       ]
     },
     "VideoAmp": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 6,
+      "consecutive_zero_days": 7,
       "last_nonzero_count": 1,
       "last_nonzero_date": "2026-12-04",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -3353,16 +3358,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 1
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 1
         }
       ]
     },
     "Tripadvisor": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 20,
       "last_http_status": 200,
@@ -3370,8 +3370,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 20,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 20
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3436,16 +3441,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 16
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 16
         }
       ]
     },
     "Nextdoor": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 26,
       "last_http_status": 200,
@@ -3453,8 +3453,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 26,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 26
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3519,16 +3524,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 24
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 24
         }
       ]
     },
     "Raptive": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 4,
       "last_http_status": 200,
@@ -3536,8 +3536,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 4,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 4
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3600,11 +3605,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 5
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 5
         }
@@ -3616,11 +3616,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — Not Found",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 22,
       "last_nonzero_count": 1,
       "last_nonzero_date": "2026-08-18",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -3683,11 +3688,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -3702,16 +3702,21 @@
       }
     },
     "Nielsen": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 156,
+      "consecutive_zero_days": 157,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -3776,16 +3781,11 @@
           "date": "2026-11-28",
           "status": "zero",
           "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
-          "status": "zero",
-          "jobs": 0
         }
       ]
     },
     "Perplexity": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 146,
       "last_http_status": 200,
@@ -3793,8 +3793,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 146,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 146
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3859,16 +3864,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 150
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 150
         }
       ]
     },
     "Cohere": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 110,
       "last_http_status": 200,
@@ -3876,8 +3876,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 110,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 110
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -3942,11 +3947,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 121
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 123
         }
       ]
     },
@@ -3956,11 +3956,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"ok\":false,\"error\":\"Document not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 62,
       "last_nonzero_count": 168,
       "last_nonzero_date": "2026-07-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -4025,11 +4030,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -4042,7 +4042,7 @@
       }
     },
     "Scale AI": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 161,
       "last_http_status": 200,
@@ -4050,8 +4050,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 161,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 161
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4116,25 +4121,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 158
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 158
         }
       ]
     },
     "Databricks": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 821,
+      "last_job_count": 808,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 821,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 808,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 808
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4199,25 +4204,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 889
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 881
         }
       ]
     },
     "Snowflake": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 411,
+      "last_job_count": 409,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 411,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 409,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 409
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4282,11 +4287,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 380
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 379
         }
       ]
     },
@@ -4296,11 +4296,16 @@
       "last_job_count": 36,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 36,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -4365,11 +4370,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -4382,7 +4382,7 @@
       }
     },
     "Mixpanel": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 43,
       "last_http_status": 200,
@@ -4390,8 +4390,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 43,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 43
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4456,16 +4461,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 41
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 41
         }
       ]
     },
     "Branch": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 12,
       "last_http_status": 200,
@@ -4473,8 +4473,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 12,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 12
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4539,25 +4544,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 8
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 8
         }
       ]
     },
     "AppsFlyer": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 46,
+      "last_job_count": 45,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 46,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 45,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 45
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4622,25 +4627,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 52
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 52
         }
       ]
     },
     "Braze": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 380,
+      "last_job_count": 386,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 380,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 386,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 386
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4705,11 +4710,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 357
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 351
         }
       ]
     },
@@ -4719,11 +4719,16 @@
       "last_job_count": 18,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 18,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -4788,11 +4793,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -4805,7 +4805,7 @@
       }
     },
     "Customer.io": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 16,
       "last_http_status": 200,
@@ -4813,8 +4813,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 16,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 16
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -4879,11 +4884,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 22
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 22
         }
       ]
     },
@@ -4893,11 +4893,16 @@
       "last_job_count": 85,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 85,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -4962,11 +4967,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -4979,16 +4979,21 @@
       }
     },
     "AppLovin": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 37,
+      "last_job_count": 35,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 37,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 35,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 35
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5053,25 +5058,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 41
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 41
         }
       ]
     },
     "Poshmark": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 156,
+      "consecutive_zero_days": 157,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -5134,27 +5139,27 @@
         },
         {
           "date": "2026-11-28",
-          "status": "zero",
-          "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
           "status": "zero",
           "jobs": 0
         }
       ]
     },
     "Mercari": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 21,
+      "consecutive_zero_days": 22,
       "last_nonzero_count": 2,
       "last_nonzero_date": "2026-09-09",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -5219,16 +5224,11 @@
           "date": "2026-11-28",
           "status": "zero",
           "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
-          "status": "zero",
-          "jobs": 0
         }
       ]
     },
     "OfferUp": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 6,
       "last_http_status": 200,
@@ -5236,8 +5236,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 6,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 6
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5302,25 +5307,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 4
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 4
         }
       ]
     },
     "StockX": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 19,
+      "last_job_count": 18,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 19,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 18,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 18
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5385,11 +5390,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 24
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 24
         }
       ]
     },
@@ -5399,11 +5399,16 @@
       "last_job_count": 211,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — Not Found",
-      "consecutive_failures": 127,
+      "consecutive_failures": 128,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 211,
       "last_nonzero_date": "2026-05-26",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -5466,11 +5471,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -5485,7 +5485,7 @@
       }
     },
     "Substack": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 21,
       "last_http_status": 200,
@@ -5493,8 +5493,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 21,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 21
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5557,27 +5562,27 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 20
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 20
         }
       ]
     },
     "Medium": {
-      "last_success": "2026-12-10",
-      "last_status": "ok",
-      "last_job_count": 2,
+      "last_success": "2026-12-11",
+      "last_status": "zero",
+      "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 0,
+      "consecutive_zero_days": 1,
       "last_nonzero_count": 2,
       "last_nonzero_date": "2026-12-10",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5642,16 +5647,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 2
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 2
         }
       ]
     },
     "Patreon": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 16,
       "last_http_status": 200,
@@ -5659,8 +5659,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 16,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 16
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5725,16 +5730,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 21
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 21
         }
       ]
     },
     "Doximity": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 13,
       "last_http_status": 200,
@@ -5742,8 +5742,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 13,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 13
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5808,25 +5813,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 11
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 11
         }
       ]
     },
     "Zocdoc": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 64,
+      "last_job_count": 65,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 64,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 65,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 65
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5891,16 +5896,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 63
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 64
         }
       ]
     },
     "Calm": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 1,
       "last_http_status": 200,
@@ -5908,8 +5908,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 1,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 1
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -5972,11 +5977,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 1
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 1
         }
@@ -5988,11 +5988,16 @@
       "last_job_count": 4,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 4,
       "last_nonzero_date": "2026-12-08",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -6055,11 +6060,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 4
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 4
         }
@@ -6074,7 +6074,7 @@
       }
     },
     "Capsule": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 4,
       "last_http_status": 200,
@@ -6082,8 +6082,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 4,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 4
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6148,16 +6153,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 4
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 4
         }
       ]
     },
     "Collective Health": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 5,
       "last_http_status": 200,
@@ -6165,8 +6165,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 5,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 5
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6229,27 +6234,27 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 7
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 7
         }
       ]
     },
     "Screenverse": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 56,
+      "consecutive_zero_days": 57,
       "last_nonzero_count": 1,
       "last_nonzero_date": "2026-08-05",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -6312,11 +6317,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "zero",
-          "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
           "status": "zero",
           "jobs": 0
         }
@@ -6328,11 +6328,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — Not Found",
-      "consecutive_failures": 32,
+      "consecutive_failures": 33,
       "consecutive_zero_days": 124,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -6395,11 +6400,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -6414,16 +6414,21 @@
       }
     },
     "Hivestack": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 147,
+      "consecutive_zero_days": 148,
       "last_nonzero_count": 1,
       "last_nonzero_date": "2026-05-06",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -6488,16 +6493,11 @@
           "date": "2026-11-28",
           "status": "zero",
           "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
-          "status": "zero",
-          "jobs": 0
         }
       ]
     },
     "Broadsign": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 10,
       "last_http_status": 200,
@@ -6505,8 +6505,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 10,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 10
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6571,16 +6576,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 11
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 11
         }
       ]
     },
     "Runway": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 3,
       "last_http_status": 200,
@@ -6588,8 +6588,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 3,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 3
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6654,25 +6659,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 3
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 3
         }
       ]
     },
     "ElevenLabs": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 87,
+      "last_job_count": 83,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 87,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 83,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 83
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6737,11 +6742,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 109
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 108
         }
       ]
     },
@@ -6751,11 +6751,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 74,
+      "consecutive_failures": 75,
       "consecutive_zero_days": 82,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -6820,11 +6825,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -6837,16 +6837,21 @@
       }
     },
     "Writer": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 48,
+      "last_job_count": 49,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 48,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 49,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 49
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6911,16 +6916,11 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 45
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 45
         }
       ]
     },
     "Typeface": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 16,
       "last_http_status": 200,
@@ -6928,8 +6928,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 16,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 16
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -6994,25 +6999,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 16
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 16
         }
       ]
     },
     "Glean": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 109,
+      "last_job_count": 110,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 109,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 110,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 110
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -7077,11 +7082,6 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 121
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 121
         }
       ]
     },
@@ -7091,11 +7091,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 121,
+      "consecutive_failures": 122,
       "consecutive_zero_days": 15,
       "last_nonzero_count": 21,
       "last_nonzero_date": "2026-05-17",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -7158,11 +7163,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "fail",
-          "jobs": null
-        },
-        {
-          "date": "2026-11-27",
           "status": "fail",
           "jobs": null
         }
@@ -7182,11 +7182,16 @@
       "last_job_count": 0,
       "last_http_status": 404,
       "last_error": "HTTP 404 Not Found — {\"status\":404,\"error\":\"Job not found\"}",
-      "consecutive_failures": 108,
+      "consecutive_failures": 109,
       "consecutive_zero_days": 48,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "fail",
+          "jobs": null
+        },
         {
           "date": "2026-12-10",
           "status": "fail",
@@ -7251,11 +7256,6 @@
           "date": "2026-11-28",
           "status": "fail",
           "jobs": null
-        },
-        {
-          "date": "2026-11-27",
-          "status": "fail",
-          "jobs": null
         }
       ],
       "persistent_failure": {
@@ -7268,7 +7268,7 @@
       }
     },
     "Kabam": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
       "last_job_count": 24,
       "last_http_status": 200,
@@ -7276,8 +7276,13 @@
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
       "last_nonzero_count": 24,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 24
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -7342,25 +7347,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 34
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 34
         }
       ]
     },
     "Scopely": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 166,
+      "last_job_count": 163,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 166,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 163,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 163
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -7425,25 +7430,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 165
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 165
         }
       ]
     },
     "Bumble": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "zero",
       "last_job_count": 0,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
-      "consecutive_zero_days": 156,
+      "consecutive_zero_days": 157,
       "last_nonzero_count": null,
       "last_nonzero_date": null,
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "zero",
+          "jobs": 0
+        },
         {
           "date": "2026-12-10",
           "status": "zero",
@@ -7508,25 +7513,25 @@
           "date": "2026-11-28",
           "status": "zero",
           "jobs": 0
-        },
-        {
-          "date": "2026-11-27",
-          "status": "zero",
-          "jobs": 0
         }
       ]
     },
     "Match Group": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 75,
+      "last_job_count": 73,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 75,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 73,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 73
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -7591,25 +7596,25 @@
           "date": "2026-11-28",
           "status": "ok",
           "jobs": 73
-        },
-        {
-          "date": "2026-11-27",
-          "status": "ok",
-          "jobs": 73
         }
       ]
     },
     "Jane Street": {
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "last_status": "ok",
-      "last_job_count": 222,
+      "last_job_count": 221,
       "last_http_status": 200,
       "last_error": null,
       "consecutive_failures": 0,
       "consecutive_zero_days": 0,
-      "last_nonzero_count": 222,
-      "last_nonzero_date": "2026-12-10",
+      "last_nonzero_count": 221,
+      "last_nonzero_date": "2026-12-11",
       "history": [
+        {
+          "date": "2026-12-11",
+          "status": "ok",
+          "jobs": 221
+        },
         {
           "date": "2026-12-10",
           "status": "ok",
@@ -7672,11 +7677,6 @@
         },
         {
           "date": "2026-11-28",
-          "status": "ok",
-          "jobs": 219
-        },
-        {
-          "date": "2026-11-27",
           "status": "ok",
           "jobs": 219
         }
